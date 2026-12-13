@@ -18,13 +18,13 @@
 window.MOKA_NEWS = {
   "items": [
     {
-      "date": "2026-12-13",
-      "title": "#白銀の城 12/14#V名探偵決定戦",
-      "category": "",
-      "text": "",
-      "expiresAt": "",
-      "url": "",
-      "linkLabel": ""
+      "date": "2026-12-11",
+      "title": "#白銀の城 12/14 世界同時リリース！ #V名探偵決定戦へ参加！",
+      "category": "PR案件",
+      "text": "#PR\n12/14 世界同時リリース！#白銀の城  の大型企画 #V名探偵決定戦 ！",
+      "expiresAt": "2026-12-29T09:00:00+09:00",
+      "url": "https://silverpalace.onelink.me/2G4v/l5ecdu7i",
+      "linkLabel": "ゲームのダウンロードはこちらから▽"
     },
     {
       "date": "2026-10-31",
