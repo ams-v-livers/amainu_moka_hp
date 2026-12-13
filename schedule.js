@@ -14,12 +14,19 @@
    ================================================== */
 
 window.MOKA_SCHEDULE = {
-  items: [
+  "items": [
     {
-      start: "2026-11-21T18:00:00+09:00",
-      title: "#TJA4RUST LAST DAY  世界の終幕はどうなる…？",
-      platform: "YouTube",
-      url: "https://youtube.com/live/_iTsCdqgIG0?feature=share"
+      "platform": "YouTube",
+      "title": "#白銀の城 #PR ついにリリース！待ってた！！ #V名探偵決定戦 だ～！【＃甘犬LIVE 】",
+      "start": "2026-12-14T12:00:00+09:00",
+      "end": "",
+      "url": "https://youtube.com/live/MedqQx1a3Cg?feature=share"
+    },
+    {
+      "start": "2026-11-21T18:00:00+09:00",
+      "title": "#TJA4RUST LAST DAY  世界の終幕はどうなる…？",
+      "platform": "YouTube",
+      "url": "https://youtube.com/live/_iTsCdqgIG0?feature=share"
     }
   ]
 };
