@@ -17,6 +17,13 @@ window.MOKA_SCHEDULE = {
   "items": [
     {
       "platform": "YouTube",
+      "title": "#白銀の城 #PR 🏰 今日はメイン/サブ/探索を進める！ #V名探偵決定戦 だ～！【＃甘犬LIVE 】",
+      "start": "2026-12-15T13:00:00+09:00",
+      "end": "",
+      "url": "https://youtube.com/live/AXxbfo5VRkk?feature=share"
+    },
+    {
+      "platform": "YouTube",
       "title": "#白銀の城 #PR ついにリリース！待ってた！！ #V名探偵決定戦 だ～！【＃甘犬LIVE 】",
       "start": "2026-12-14T12:00:00+09:00",
       "end": "",
